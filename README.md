@@ -29,7 +29,7 @@ package.json
 Build the Docker image:
 
 ```bash
-docker build -t nft-contract .
+docker build -t nft-contract
 ```
 
 Run the test suite:
