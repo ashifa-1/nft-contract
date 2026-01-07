@@ -30,14 +30,16 @@ Build the Docker image:
 
 ```bash
 docker build -t nft-contract .
+```
 
 Run the test suite:
 
 ```bash
--> docker run nft-contract
-
+docker run nft-contract
+```
 
 The Docker setup ensures the project can be evaluated in a clean, reproducible environment without any manual setup.
+
 The container installs all dependencies, compiles the contract, and runs the full test suite automatically.
 
 ## Tooling
